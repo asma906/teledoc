@@ -1,0 +1,61 @@
+# Translation of Plugins - WP Rollback &#8211; Rollback Plugins and Themes - Stable (latest release) in English (Australia)
+# This file is distributed under the same license as the Plugins - WP Rollback &#8211; Rollback Plugins and Themes - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2019-11-18 10:00:21+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: en_AU\n"
+"Project-Id-Version: Plugins - WP Rollback &#8211; Rollback Plugins and Themes - Stable (latest release)\n"
+
+#. translators: %s Link.
+#: wp-rollback.php:278
+msgid "Sorry, we couldn't find a changelog entry found for this version. Try checking the <a href=\"%s\" target=\"_blank\">developer log</a> on WP.org."
+msgstr "Sorry, we couldn't find a changelog entry found for this version. Try checking the <a href=\"%s\" target=\"_blank\">developer log</a> on WP.org."
+
+#: wp-rollback.php:634
+msgid "(WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.)"
+msgstr "(WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.)"
+
+#: wp-rollback.php:631
+msgid "An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href=\"https://wordpress.org/support/\">support forums</a>."
+msgstr "An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href=\"https://wordpress.org/support/\">support forums</a>."
+
+#: wp-rollback.php:359
+msgid "You do not have sufficient permissions to perform rollbacks for this site."
+msgstr "You do not have sufficient permissions to perform rollbacks for this site."
+
+#: wp-rollback.php:284
+msgid "Please select a version number to perform a rollback."
+msgstr "Please select a version number to perform a rollback."
+
+#: wp-rollback.php:246 build/admin.js:1
+msgid "Loading..."
+msgstr "Loading&hellip;"
+
+#: wp-rollback.php:242
+msgid "No Rollback Available: This is a non-WordPress.org theme."
+msgstr "No Rollback Available: This is a non-WordPress.org theme."
+
+#: wp-rollback.php:142 wp-rollback.php:154
+msgid "Cheatin&#8217; huh?"
+msgstr "Cheatin&#8217; eh?"
+
+#: src/class-rollback-multisite-compatibility.php:83 wp-rollback.php:241
+#: wp-rollback.php:403 wp-rollback.php:404 wp-rollback.php:514 build/admin.js:1
+#: build/admin.js:4
+msgid "Rollback"
+msgstr "Rollback"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: wp-rollback.php build/admin.js:1
+msgid "WP Rollback"
+msgstr "WP Rollback"
+
+#: src/rollback-action.php:49
+msgid "This rollback request is missing a proper query string. Please contact support."
+msgstr "This rollback request is missing a proper query string. Please contact support."

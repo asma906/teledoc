@@ -1,0 +1,525 @@
+<?php
+/**
+ *
+ * The template part for displaying the dashboard.
+ *
+ * @package   doccure
+ * @author    Dreams Technologies
+ * @link     https://dreamstechnologies.com/
+ * @since 1.0
+ */
+<<<<<<< HEAD
+global $current_user;
+$show_earning	= doccure_theme_option('show_earning');
+$listing_type	= doccure_theme_option('listing_type');
+?>
+<?php	
+get_template_part('directory/front-end/templates/doctors/dashboard', 'current-appointment-listing');
+get_template_part('directory/front-end/templates/dashboard', 'package-detail');
+=======
+global $current_user, $post,$doccure_options;
+$user_identity 	 	= $current_user->ID;
+$linked_profile  	= doccure_get_linked_profile_id($user_identity);
+$post_id 		 	= $linked_profile;
+
+$package_expiry		= doccure_get_subscription_metadata('dc_bookings',$user_identity);
+$meta_query_args	= array();
+$date_format		= get_option('date_format');
+$appointment_date 	= !empty( $_GET['appointment_date']) ? $_GET['appointment_date'] : '';
+$show_posts 		= get_option('posts_per_page') ? get_option('posts_per_page') : 10;
+$pg_page 			= get_query_var('page') ? get_query_var('page') : 1; 
+$pg_paged 			= get_query_var('paged') ? get_query_var('paged') : 1;
+$paged 				= max($pg_page, $pg_paged);
+$order 	 			= 'DESC';
+$sorting 			= 'ID';
+
+/*Total Appointment*/
+$args = array(	
+    'post_type' 		=> 'booking',
+    'orderby' 			=> $sorting,
+    'order' 			=> $order,
+	'post_status' 		=> array('publish','pending','cancelled'),
+    'suppress_filters'  => false,
+	'posts_per_page'    => -1
+);
+
+$meta_query_args[] = array(
+	'key' 		=> '_doctor_id',
+	'value' 	=> $linked_profile,
+	'compare' 	=> '='
+);
+
+$query_relation 	= array('relation' => 'AND',);
+$args['meta_query'] = array_merge($query_relation, $meta_query_args);
+
+$querytot 		= new WP_Query($args);
+$count_post = $querytot->found_posts;
+
+/*Total Today Appointment*/ 
+
+$today = date_i18n('Y-m-d');
+if( !empty( $localized_date ) ) {
+	$meta_query_args[] = array(
+		'key' 		=> '_appointment_date',
+		'value' 	=> $today,
+		'compare' 	=> '='
+	);
+	$query_relation 	= array('relation' => 'AND',);
+	$args['meta_query'] = array_merge($query_relation, $meta_query_args);
+}
+$query_app 		= new WP_Query($args);
+$todaypatapp = $query_app->found_posts;
+
+/*Card Summary details*/
+$totalpatients = $count_post;
+$totalpatientstoday = $todaypatapp;
+$totalappoinmentstoday = $todaypatapp;
+
+/*Appointment listing*/
+$args['posts_per_page'] = 5;
+$query_relationtot 	= array('relation' => 'AND',);
+$argstot['meta_query'] = array_merge($query_relationtot, $meta_query_args);
+$query	= new WP_Query($args);
+
+/*Recent patinents*/
+$args['posts_per_page'] = 2;
+$query_relationtot 	= array('relation' => 'AND',);
+$argstot['meta_query'] = array_merge($query_relationtot, $meta_query_args);
+$queryrecent 		= new WP_Query($args);
+
+/*Upcoming Appointment*/
+$argsup = array(	
+    'post_type' 		=> 'booking',
+    'orderby' 			=> $sorting,
+    'order' 			=> 'ASC',
+	'post_status' 		=> array('publish'),
+    'suppress_filters'  => false,
+	'posts_per_page'    => 1
+);
+
+$meta_query_argsup[] = array(
+	'key' 		=> '_doctor_id',
+	'value' 	=> $linked_profile,
+	'compare' 	=> '='
+);
+
+$query_relationup 	= array('relation' => 'AND',);
+$argsup['meta_query'] = array_merge($query_relationup, $meta_query_argsup);
+$queryup 		= new WP_Query($argsup);
+?>
+
+	<div class="row">
+		<div class="col-xl-4 d-flex">
+			<div class="dashboard-box-col w-100">
+				<div class="dashboard-widget-box">
+					<div class="dashboard-content-info">
+						<h6><?php echo esc_html_e('Total Patients','doccure'); ?></h6>
+						<h4><?PHP echo $totalpatients; ?></h4>
+						<span class="text-success"><i class="fa-solid fa-arrow-up"></i>15% <?php echo esc_html_e('From Last Week','doccure'); ?></span>
+					</div>
+					<div class="dashboard-widget-icon">
+						<span class="dash-icon-box"><i class="fa-solid fa-user-injured"></i></span>
+					</div>
+				</div>
+				
+				<div class="dashboard-widget-box">
+					<div class="dashboard-content-info">
+						<h6><?php echo esc_html('Patients Today','doccure'); ?></h6>
+						<h4><?PHP echo $totalpatientstoday; ?></h4>
+						<span class="text-danger"><i class="fa-solid fa-arrow-up"></i>15% <?php echo esc_html_e('From Yesterday','doccure'); ?></span>
+					</div>
+					<div class="dashboard-widget-icon">
+						<span class="dash-icon-box"><i class="fa-solid fa-user-clock"></i></span>
+					</div>
+				</div>
+				<div class="dashboard-widget-box">
+					<div class="dashboard-content-info">
+						<h6><?php echo esc_html('Appointments Today','doccure'); ?></h6>
+						<h4><?PHP echo $totalappoinmentstoday; ?></h4>
+						
+						<span class="text-success"><i class="fa-solid fa-arrow-up"></i>20% <?php echo esc_html_e('From Yesterday','doccure'); ?></span>
+					</div>
+					<div class="dashboard-widget-icon">
+						<span class="dash-icon-box"><i class="fa-solid fa-calendar-days"></i></span>
+					</div>
+				</div>
+			</div>							
+		</div>
+		
+		<div class="col-xl-8 d-flex">
+			<div class="dashboard-card w-100">
+			<?php if( $query->have_posts() ){ ?>
+				<div class="dashboard-card-head">
+					<div class="header-title">
+						<h5><?php echo esc_html_e('Appointment','doccure'); ?></h5>
+					</div>
+					<div class="dropdown header-dropdown">
+						<a class="dropdown-toggle nav-tog" data-bs-toggle="dropdown" href="javascript:void(0);">
+							<?php echo esc_html_e('Last 7 Days','doccure'); ?>
+						</a>
+						<div class="dropdown-menu dropdown-menu-end">
+							<a href="javascript:void(0);" class="dropdown-item">
+								<?php echo esc_html_e('Today','doccure'); ?>
+							</a>
+							<a href="javascript:void(0);" class="dropdown-item">
+								<?php echo esc_html_e('This Month','doccure'); ?>
+							</a>
+						</div>
+					</div>
+					
+				</div>
+				<div class="dashboard-card-body">
+					<div class="table-responsive">
+						<table class="table dashboard-table appoint-table">
+							<tbody>
+							<?php
+								while ($query->have_posts()) : $query->the_post(); 
+									global $post;
+									$post_auter	= get_post_field( 'post_author',$post->ID );
+									$user_type	= get_post_meta( $post->ID,'_user_type',true);
+
+									$thumbnail	= '';
+									
+									if( empty($user_type) || ($user_type ==='regular_users') ){
+										$link_id		= doccure_get_linked_profile_id( $post_auter );
+										$name			= doccure_full_name( $link_id );
+										$thumbnail      = doccure_prepare_thumbnail($link_id, $width, $height);
+									} else {
+										$am_booking	= get_post_meta( $post->ID,'_am_booking',true);
+										$name	= !empty($am_booking['_user_details']['full_name']) ? $am_booking['_user_details']['full_name'] : '';
+									}
+									$name		= !empty( $name ) ? $name : ''; 
+
+									$email		= get_post_meta($post->ID,'bk_email', true);
+									$phone		= get_post_meta($post->ID,'bk_phone', true);
+									$doctor_id		= get_post_meta($post->ID,'_doctor_id', true);
+									//$location_id		= get_post_meta($post->ID,'_booking_hospitals', true);
+									$location_id	= get_post_meta($post->ID, '_hospital_id', true);
+									$linked_profile  	= doccure_get_linked_profile_id($user_identity);
+									$location		= doccure_get_location($linked_profile);
+									$country		= !empty( $location['_country'] ) ? $location['_country'] : '';
+									
+									$post_status	= get_post_status( $post->ID );
+									if($post_status === 'pending'){
+										$post_status	= esc_html__('Pending','doccure');
+									} elseif($post_status === 'publish'){
+										$post_status	= esc_html__('Confirmed','doccure');
+									} elseif($post_status === 'draft'){
+										$post_status	= esc_html__('Pending','doccure');
+									} elseif($post_status === 'cancelled'){
+										$post_status	= esc_html__('Cancelled','doccure');
+									}
+				
+									$ap_date		= get_post_meta( $post->ID,'_appointment_date',true);
+									$ap_date		= !empty( $ap_date ) ? strtotime($ap_date) : '';
+
+									
+
+									$slots			= get_post_meta($post->ID,'_booking_slot', true);
+									$slots			= !empty( $slots ) ? explode('-', $slots) : '';
+									$tine_slot		= $slots;
+									if( !empty( $slots ) ) {
+										$time_format 	= get_option('time_format');
+										$slots	= date( $time_format,strtotime('2016-01-01' . $slots[0]) );
+									   }
+							?>
+								<tr>
+									<td>
+										<div class="patient-info-profile">
+											<a href="javascript:void(0);" class="table-avatar">
+												<?php if (!empty($thumbnail)) : ?>
+													 <img src="<?php echo esc_url($thumbnail); ?>" alt="<?php echo esc_attr($name); ?>">
+												 <?php else : ?>
+													 <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/dravatar-255x250.jpg'); ?>" alt="Default Image">
+												 <?php endif; ?>
+											</a>
+											<div class="patient-name-info">
+												<span><?php echo esc_html($post->post_title); ?></span>
+												<h5><a href="javascript:void(0);"><?php echo esc_html($name); ?></a></h5>
+											</div>
+										</div>
+										
+									</td>
+									<td>
+										<div class="appointment-date-created">
+											<h6><?php echo date_i18n('d M Y',$ap_date);?> <?php echo esc_html($slots);?></h6>
+											<span class="badge table-badge"><?php esc_html_e('General Visit', 'doccure'); ?></span>
+										</div>
+									</td>
+									<td>
+										<div class="apponiment-view d-flex align-items-center">
+											<a href="#"><i class="isax isax-eye4"></i></a>
+										</div>
+									</td>
+								</tr>
+							<?PHP endwhile; wp_reset_postdata(); ?>
+								
+							</tbody>
+						</table>
+					</div>
+				</div>
+				
+			</div>
+			<?php 
+			} else{ 
+				do_action('doccure_empty_records_html','dc-empty-booking dc-emptyholder-sm',esc_html__( 'There are no appointments booked.', 'doccure' ));
+			} 
+		?>
+		</div> 
+		
+		<div class="col-xl-5 d-flex">
+			<div class="dashboard-chart-col w-100">
+				
+				<div class="dashboard-card w-100">
+					<div class="dashboard-card-head">
+						<div class="header-title">
+							<h5><?php echo esc_html_e('Recent Patients','doccure'); ?></h5>
+						</div>
+						<div class="card-view-link">
+							<a href="javascript:void(0);"><?php echo esc_html_e('View All','doccure'); ?></a>
+						</div>
+					</div>
+					<div class="dashboard-card-body">
+					<?php if( $queryrecent->have_posts() ){ ?>
+						<div class="d-flex recent-patient-grid-boxes">
+							<?php
+								while ($queryrecent->have_posts()) : $queryrecent->the_post(); 
+								global $post;
+								$post_auter	= get_post_field( 'post_author',$post->ID );
+								$user_type	= get_post_meta( $post->ID,'_user_type',true);
+
+								$thumbnail	= '';
+								
+								if( empty($user_type) || ($user_type ==='regular_users') ){
+									$link_id		= doccure_get_linked_profile_id( $post_auter );
+									$name			= doccure_full_name( $link_id );
+									$thumbnail      = doccure_prepare_thumbnail($link_id, $width, $height);
+								} else {
+									$am_booking	= get_post_meta( $post->ID,'_am_booking',true);
+									$name	= !empty($am_booking['_user_details']['full_name']) ? $am_booking['_user_details']['full_name'] : '';
+								}								
+								$name		= !empty( $name ) ? $name : ''; 
+							?>
+							<div class="recent-patient-grid">
+								<a href="patient-details.html" class="patient-img">
+									<?php if (!empty($thumbnail)) : ?>
+										 <img src="<?php echo esc_url($thumbnail); ?>" alt="<?php echo esc_attr($name); ?>">
+									<?php else : ?>
+										 <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/dravatar-255x250.jpg'); ?>" alt="Default Image">
+									<?php endif; ?>
+								</a>
+								<h5><a href="patient-details.html"><?PHP echo esc_html($name); ?></a></h5>
+								<span><?php echo esc_html_e('Patient ID','doccure'); ?>: <?php echo esc_html_e('P','doccure'); ?><?PHP echo $post_auter; ?></span>
+								<!--<div class="date-info">
+									<p>Last Appointment
+										15 Mar 2024</p>
+								</div>-->
+							</div>
+							<?PHP endwhile; wp_reset_postdata(); ?>
+							
+						</div>
+					<?PHP } else { ?>							
+						<div class="d-flex recent-patient-grid-boxes">
+							
+							<h5><a href="patient-details.html"><?php echo esc_html_e('No Recent Patient','doccure'); ?></a></h5>
+							
+						</div>
+					<?PHP } ?>
+					</div>
+					
+				</div>
+			</div>
+		</div>
+		<div class="col-xl-7 d-flex">			
+			<div class="dashboard-main-col w-100">
+			<?php if( $queryup->have_posts() ){ ?>
+			<?php
+				while ($queryup->have_posts()) : $queryup->the_post(); 
+					global $post;
+					$post_auter	= get_post_field( 'post_author',$post->ID );
+					$user_type	= get_post_meta( $post->ID,'_user_type',true);
+
+					$thumbnail	= '';
+					
+					if( empty($user_type) || ($user_type ==='regular_users') ){
+						$link_id		= doccure_get_linked_profile_id( $post_auter );
+						$name			= doccure_full_name( $link_id );
+						$thumbnail      = doccure_prepare_thumbnail($link_id, $width, $height);
+					} else {
+						$am_booking	= get_post_meta( $post->ID,'_am_booking',true);
+						$name	= !empty($am_booking['_user_details']['full_name']) ? $am_booking['_user_details']['full_name'] : '';
+					}
+					$name		= !empty( $name ) ? $name : ''; 
+
+					$email		= get_post_meta($post->ID,'bk_email', true);
+					$phone		= get_post_meta($post->ID,'bk_phone', true);
+					$doctor_id		= get_post_meta($post->ID,'_doctor_id', true);
+					//$location_id		= get_post_meta($post->ID,'_booking_hospitals', true);
+					$location_id	= get_post_meta($post->ID, '_hospital_id', true);
+					$linked_profile  	= doccure_get_linked_profile_id($user_identity);
+					$location		= doccure_get_location($linked_profile);
+					$country		= !empty( $location['_country'] ) ? $location['_country'] : '';
+					
+					$post_status	= get_post_status( $post->ID );
+					if($post_status === 'pending'){
+						$post_status	= esc_html__('Pending','doccure');
+					} elseif($post_status === 'publish'){
+						$post_status	= esc_html__('Confirmed','doccure');
+					} elseif($post_status === 'draft'){
+						$post_status	= esc_html__('Pending','doccure');
+					} elseif($post_status === 'cancelled'){
+						$post_status	= esc_html__('Cancelled','doccure');
+					}
+
+					$ap_date		= get_post_meta( $post->ID,'_appointment_date',true);
+					$ap_date		= !empty( $ap_date ) ? strtotime($ap_date) : '';
+					
+					if ( $ap_date ) {
+						if ( date('Y-m-d', $ap_date) === date('Y-m-d') ) {
+							$dayname = 'Today';
+						} else {
+							$dayname = date('l', $ap_date); // e.g., Monday, Tuesday
+						}
+					}			
+
+					$slots			= get_post_meta($post->ID,'_booking_slot', true);
+					$slots			= !empty( $slots ) ? explode('-', $slots) : '';
+					$tine_slot		= $slots;
+					if( !empty( $slots ) ) {
+						$time_format 	= get_option('time_format');
+						$slots	= date( $time_format,strtotime('2016-01-01' . $slots[0]) );
+					   }
+			?>
+				<div class="upcoming-appointment-card">
+					<div class="title-card">
+						<h5><?php echo esc_html_e('Upcoming Appointment','doccure'); ?></h5>
+					</div>
+					<div class="upcoming-patient-info">
+						<div class="info-details">
+							<span class="img-avatar"><?php if (!empty($thumbnail)) : ?>
+								 <img src="<?php echo esc_url($thumbnail); ?>" alt="<?php echo esc_attr($name); ?>">
+							 <?php else : ?>
+								 <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/dravatar-255x250.jpg'); ?>" alt="Default Image">
+							 <?php endif; ?></span>
+							<div class="name-info">
+								<span><?php echo esc_html($post->post_title); ?></span>
+								<h6><?php echo esc_html($name); ?></h6>
+							</div>
+							
+						</div>
+						<div class="date-details">
+							<span><?php echo esc_html_e('General visit','doccure'); ?></span>
+							<h6><?PHP echo $dayname; ?>, <?PHP echo $slots; ?></h6>
+						</div>
+						<div class="circle-bg">
+							<img src="<?php echo get_template_directory_uri(); ?>/assets/images/dashboard-circle-bg.png" alt="Img">
+						</div>
+					</div>
+					<div class="appointment-card-footer">
+						<h5><i class="fa-solid fa-video"></i><?php echo esc_html_e('Video Appointment','doccure'); ?></h5>
+						<div class="btn-appointments">
+							<a href="chat-doctor.html" class="btn"><?php echo esc_html_e('Chat Now','doccure'); ?></a>
+							<a href="doctor-appointment-start.html" class="btn"><?php echo esc_html_e('Start Appointment','doccure'); ?></a>
+						</div>
+					</div>
+				</div>
+				<?PHP endwhile; wp_reset_postdata(); ?>
+			<?PHP } ?>
+			</div>
+		</div>
+		<div class="col-xl-12 d-flex">	
+			<div class="dashboard-main-col w-100">
+			<?php 
+			// Optional: limit how many invoices to show
+			$invoice_limit = 5;
+
+			// Get recent orders linked to this vendor
+			$argsorders = array(
+				'post_type'      => 'shop_order',
+				'post_status'    => array('wc-on-hold', 'wc-completed', 'wc-processing'),
+				'posts_per_page' => $invoice_limit,
+				'orderby'        => 'date',
+				'order'          => 'DESC',
+				'meta_query'     => array(
+					array(
+						'key'     => 'doctor_id', // Replace with your actual meta key if needed
+						'value'   => $linked_profile,
+						'compare' => '=',
+					),
+				),
+			);
+
+			$orders = new WP_Query($argsorders);
+			if( $orders->have_posts() ){ ?>
+				<div class="dashboard-card w-100">
+					<div class="dashboard-card-head">
+						<div class="header-title">
+							<h5><?php echo esc_html_e('Recent Invoices','doccure'); ?></h5>
+						</div>
+						<div class="card-view-link">
+							<a href="javascript:void(0);"><?php echo esc_html_e('View All','doccure'); ?></a>
+						</div>
+					</div>
+					<div class="dashboard-card-body">
+						<div class="table-responsive">
+							<table class="table dashboard-table">
+								<tbody>
+								<?php
+									while ($orders->have_posts()) : $orders->the_post(); 
+									global $post;
+									$post_auter	= get_post_field( 'post_author',$post->ID );
+									$userval	= get_post_meta( $post->ID,'patient_id',true);
+									$thumbnail	= '';
+									
+									$link_id		= doccure_get_linked_profile_id( $userval );
+									$name			= doccure_full_name( $link_id );
+									$thumbnail      = doccure_prepare_thumbnail($link_id, $width, $height); 
+								?>	
+									<tr>
+										<td>
+											<div class="patient-info-profile">
+												<a href="javascript:void(0);" class="table-avatar">
+													<?php if (!empty($thumbnail)) : ?>
+														 <img src="<?php echo esc_url($thumbnail); ?>" alt="<?php echo esc_attr($name); ?>">
+													<?php else : ?>
+														 <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/dravatar-255x250.jpg'); ?>" alt="Default Image">
+													<?php endif; ?>
+												</a>
+												<div class="patient-name-info">
+													<h5><a href="invoices.html"><?php echo esc_html($name); ?></a></h5>
+													<span><?php echo esc_html_e('APP','doccure'); ?>#<?php echo esc_html($post->ID); ?></span>
+												</div>
+											</div>
+										</td>
+										<td>
+											<div class="appointment-date-created">
+												<span class="paid-text"><?php echo esc_html_e('Amount','doccure'); ?></span>
+												<h6>$<?PHP echo get_post_meta( $post->ID,'_order_total',true); ?></h6>
+											</div>
+										</td>
+										<td>
+											<div class="appointment-date-created">
+												<span class="paid-text"><?php echo esc_html_e('Paid On','doccure'); ?></span>
+												<h6><?PHP echo date('d M Y', strtotime($post->post_date)); ?></h6>
+											</div>
+										</td>	
+										<td>
+											<div class="apponiment-view d-flex align-items-center">
+												<a href="javascript:void(0);"><i class="isax isax-eye4"></i></a>
+											</div>
+										</td>
+									</tr>
+								<?PHP endwhile; 
+								wp_reset_postdata();
+								?>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</div>
+			<?PHP } ?>
+			</div>
+			
+		</div>
+	</div>	
+>>>>>>> 682e8c95aa8cc36bacfcbfc556c39a5a73840b17

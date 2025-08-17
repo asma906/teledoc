@@ -1,0 +1,30 @@
+.elementor-5334 .elementor-element.elementor-element-56c1adf1:not(.elementor-motion-effects-element-type-background), .elementor-5334 .elementor-element.elementor-element-56c1adf1 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#F0F4F8;}.elementor-5334 .elementor-element.elementor-element-56c1adf1{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-5334 .elementor-element.elementor-element-56c1adf1 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}/* Start custom CSS for DoctorsSpecialities, class: .elementor-element-539c432e *//* Disable Owl Carousel layout */
+.elementor-5334 .elementor-element.elementor-element-539c432e .owl-carousel {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  gap: 30px !important;
+  overflow: visible !important;
+}
+
+/* Remove carousel structure styles */
+.elementor-5334 .elementor-element.elementor-element-539c432e .owl-stage-outer,
+.elementor-5334 .elementor-element.elementor-element-539c432e .owl-stage {
+  display: contents !important;
+  transform: none !important;
+}
+
+/* Force each item to align like a grid */
+.elementor-5334 .elementor-element.elementor-element-539c432e .owl-item {
+  width: calc(16.66% - 30px) !important; /* 6 items per row */
+  margin: 0 !important;
+  float: none !important;
+  display: block !important;
+  transform: none !important;
+}
+
+/* Remove carousel navigation */
+.elementor-5334 .elementor-element.elementor-element-539c432e .owl-nav,
+.elementor-5334 .elementor-element.elementor-element-539c432e .owl-dots {
+  display: none !important;
+}/* End custom CSS */

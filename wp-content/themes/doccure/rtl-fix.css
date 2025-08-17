@@ -1,0 +1,26 @@
+/* Make sure the doctor name is correctly aligned in RTL */
+.profile-widget .doc-name {
+    display: block !important;
+    direction: rtl !important;
+    text-align: right !important;
+    font-family: 'Cairo', sans-serif !important;
+}
+
+/* Make sure the specialty and star rating are aligned properly */
+.profile-widget .doc-name + span,
+.profile-widget .rating {
+    float: right !important;
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+/* Prevent overlapping elements */
+.profile-widget .doc-name span {
+    display: inline-block;
+    margin-left: 5px;
+}
+
+/* Align button correctly */
+.profile-widget .view-btn {
+    float: right;
+}

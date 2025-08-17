@@ -1,0 +1,72 @@
+
+---Downloaded files---
+The import files for: Doccure Elementor were successfully downloaded!
+Initial max execution time = 360
+Files info:
+Site URL = https://teledoc.com.sa
+Data file = /home/u381654102/domains/teledoc.com.sa/public_html/wp-content/themes/doccure/demo-content/demo-elementor/content.xml
+Widget file = /home/u381654102/domains/teledoc.com.sa/public_html/wp-content/themes/doccure/demo-content/demo-elementor/widgets.wie
+Customizer file = /home/u381654102/domains/teledoc.com.sa/public_html/wp-content/themes/doccure/demo-content/demo-elementor/doccure-export.dat
+Redux files:
+doccure_options -> /home/u381654102/domains/teledoc.com.sa/public_html/wp-content/themes/doccure/demo-content/demo-elementor/redux.json 
+
+
+---Importing widgets---
+Blog Sidebar : 
+
+Search - No Title - Widget already exists
+Block - No Title - Widget already exists
+Block - No Title - Widget already exists
+Archives - No Title - Widget already exists
+Tag Cloud - Tags - Widget already exists
+
+Footer Style-1 column 1  : 
+
+Navigation Menu - documentation - Widget already exists
+
+Footer Style-1 column 2  : 
+
+Navigation Menu - Treatments - Widget already exists
+
+Footer Style-1 column 3  : 
+
+Navigation Menu - Specialities - Widget already exists
+
+Footer Style-1 column 4  : 
+
+Navigation Menu - Utilites - Widget already exists
+
+Footer Style-1 column 5  : 
+
+Text - Newsletter - Widget already exists
+
+Footer Style-2 Column 1 : 
+
+Custom HTML - No Title - Widget already exists
+
+Footer Style-2 Column 2 : 
+
+Navigation Menu - Specialities - Widget already exists
+
+Footer Style-2 Column 3 : 
+
+Navigation Menu - Services - Widget already exists
+
+Footer Style-2 Column 4 : 
+
+Custom HTML - Contact Us - Widget already exists
+
+Footer Style-2 Column 5 : 
+
+Text - Newsletter - Widget already exists
+
+
+
+---Importing Redux settings---
+Redux settings import for: doccure_options finished successfully!
+
+---Importing customizer settings---
+Error: The customizer import file is not in a correct format. Please make sure to use the correct customizer import file.
+
+---ocdi/after_import---
+

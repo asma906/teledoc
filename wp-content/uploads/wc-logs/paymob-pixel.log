@@ -1,0 +1,662 @@
+
+24.07.2025 12:32:29 -  --------- merchant order id 8045_1753360229
+24.07.2025 12:32:29 -  --------- order id8045
+24.07.2025 12:32:29 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 337462
+    [pending] => false
+    [amount_cents] => 8000
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14173
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 479520
+    [created_at] => 2025-07-24T15:32:04.141275+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-07-24T15:32:22.445589+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8045_1753360229
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 2346
+    [source_data_sub_type] => MasterCard
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => 6b696a3625f70a4ae2338cce28601d906930df979689e38a0fc394ffce794faf0f53d9e0b949392a89815f6dc89e6f977947c30d9426fd2b9ec4740ddb99f5e8
+)
+
+24.07.2025 12:32:29 -  --------- POSTArray
+(
+)
+
+24.07.2025 12:32:29 -  --------- errorrrrr
+24.07.2025 12:37:40 -  --------- merchant order id 8047_1753360574
+24.07.2025 12:37:40 -  --------- order id8047
+24.07.2025 12:37:40 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 337483
+    [pending] => false
+    [amount_cents] => 8000
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14173
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 479549
+    [created_at] => 2025-07-24T15:37:15.069137+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-07-24T15:37:33.647341+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8047_1753360574
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 2346
+    [source_data_sub_type] => MasterCard
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => 720a9f56a74fab081913022534ef36a797e99e71daa9103c73b38be0a0c3c741387b3ca21c2218b11609e87b0545a33e224563806d58798c0bea82bbc86f6dbf
+)
+
+24.07.2025 12:37:40 -  --------- POSTArray
+(
+)
+
+24.07.2025 12:37:40 -  --------- errorrrrr
+27.07.2025 08:24:06 -  --------- merchant order id 8085_1753604569
+27.07.2025 08:24:06 -  --------- order id8085
+27.07.2025 08:24:06 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 350577
+    [pending] => false
+    [amount_cents] => 8000
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14173
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 491629
+    [created_at] => 2025-07-27T11:23:41.653635+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-07-27T11:23:59.372501+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8085_1753604569
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 2346
+    [source_data_sub_type] => MasterCard
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => 69fe611355a6ebdf9f4ae5c4d1fd5aaae0a6e35091ec911c16fd9efa646b5758b1b052a3bd49961fba0b004274e2a459c1b77a26e42d85811982e86069a3c999
+)
+
+27.07.2025 08:24:06 -  --------- POSTArray
+(
+)
+
+27.07.2025 08:24:06 -  --------- errorrrrr
+27.07.2025 08:41:51 -  --------- merchant order id 8093_1753605642
+27.07.2025 08:41:51 -  --------- order id8093
+27.07.2025 08:41:51 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 350650
+    [pending] => false
+    [amount_cents] => 8000
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14173
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 491715
+    [created_at] => 2025-07-27T11:41:27.084899+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-07-27T11:41:45.008067+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8093_1753605642
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 2346
+    [source_data_sub_type] => MasterCard
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => 3fcc7efbcbbf5777a878770b3b26836ad0073ea79751f28e630c225201919e3a9d0b7a27286ec22f3eb758ecbfd43e6db8006ca8a4d550ccf626823461d67d1f
+)
+
+27.07.2025 08:41:51 -  --------- POSTArray
+(
+)
+
+27.07.2025 08:41:51 -  --------- errorrrrr
+27.07.2025 09:34:21 -  --------- merchant order id 8095_1753608774
+27.07.2025 09:34:21 -  --------- order id8095
+27.07.2025 09:34:21 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 350821
+    [pending] => false
+    [amount_cents] => 100
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14173
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 491892
+    [created_at] => 2025-07-27T12:33:56.719499+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-07-27T12:34:14.997930+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8095_1753608774
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 2346
+    [source_data_sub_type] => MasterCard
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => 4950a644ee850d083c73522dc779eeee9756dbc646bb72d77103836530402bfd1d3c7d02606628fd6ff5c8a168f8b9a6db9f3126508fa98437878b73361a68a1
+)
+
+27.07.2025 09:34:21 -  --------- POSTArray
+(
+)
+
+27.07.2025 09:34:21 -  --------- errorrrrr
+27.07.2025 12:22:16 -  --------- merchant order id 8120_1753618811
+27.07.2025 12:22:16 -  --------- order id8120
+27.07.2025 12:22:16 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 351511
+    [pending] => false
+    [amount_cents] => 100
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14173
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 492630
+    [created_at] => 2025-07-27T15:21:52.093649+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-07-27T15:22:10.030341+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8120_1753618811
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 2346
+    [source_data_sub_type] => MasterCard
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => f2df48405abb20fab6ef0f9772fb413be64bbe8f814228f1c2903db9076415ccf4f18fc03e47ee9b6aa2f4fcfd40d3e466c6ab2e215066fbeebfe0d42b89cc36
+)
+
+27.07.2025 12:22:16 -  --------- POSTArray
+(
+)
+
+27.07.2025 12:22:16 -  --------- errorrrrr
+29.07.2025 08:14:53 - Array
+(
+    [amount] => 8000
+    [currency] => SAR
+    [payment_methods] => Array
+        (
+            [0] => 14373
+            [1] => 14372
+        )
+
+    [billing_data] => Array
+        (
+            [email] => yassin.blueberry@gmail.com
+            [first_name] => abdulrahman
+            [last_name] => Yaseen
+            [street] => NA
+            [phone_number] => 0502024992
+            [city] => Riyadh
+            [country] => SA
+            [state] => Saudi Ar
+            [postal_code] => 12571
+        )
+
+    [extras] => Array
+        (
+            [merchant_intention_id] => pixel_688882fd029e71.23955234_1753776893
+        )
+
+    [special_reference] => pixel_688882fd029e71.23955234_1753776893
+    [card_tokens] => Array
+        (
+        )
+
+)
+
+29.07.2025 08:14:53 - Intention response for order # Loading Pixel -- "stdClass Object\n(\n    [payment_keys] => Array\n        (\n            [0] => stdClass Object\n                (\n                    [integration] => 14372\n                    [key] => ZXlKaGJHY2lPaUpJVXpVeE1pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SjFjMlZ5WDJsa0lqb3hNVGsyTkN3aVlXMXZkVzUwWDJObGJuUnpJam80TURBd0xDSmpkWEp5Wlc1amVTSTZJbE5CVWlJc0ltbHVkR1ZuY21GMGFXOXVYMmxrSWpveE5ETTNNaXdpYjNKa1pYSmZhV1FpT2pVd01qQTJPQ3dpWW1sc2JHbHVaMTlrWVhSaElqcDdJbVpwY25OMFgyNWhiV1VpT2lKaFltUjFiSEpoYUcxaGJpSXNJbXhoYzNSZmJtRnRaU0k2SWxsaGMyVmxiaUlzSW5OMGNtVmxkQ0k2SWs1Qklpd2lZblZwYkdScGJtY2lPaUpPUVNJc0ltWnNiMjl5SWpvaVRrRWlMQ0poY0dGeWRHMWxiblFpT2lKT1FTSXNJbU5wZEhraU9pSlNhWGxoWkdnaUxDSnpkR0YwWlNJNklsTmhkV1JwSUVGeUlpd2lZMjkxYm5SeWVTSTZJbE5CSWl3aVpXMWhhV3dpT2lKNVlYTnphVzR1WW14MVpXSmxjbko1UUdkdFlXbHNMbU52YlNJc0luQm9iMjVsWDI1MWJXSmxjaUk2SWpBMU1ESXdNalE1T1RJaUxDSndiM04wWVd4ZlkyOWtaU0k2SWpFeU5UY3hJaXdpWlhoMGNtRmZaR1Z6WTNKcGNIUnBiMjRpT2lKT1FTSjlMQ0pzYjJOclgyOXlaR1Z5WDNkb1pXNWZjR0ZwWkNJNlptRnNjMlVzSW1WNGRISmhJanA3SW0xbGNtTm9ZVzUwWDJsdWRHVnVkR2x2Ymw5cFpDSTZJbkJwZUdWc1h6WTRPRGc0TW1aa01ESTVaVGN4TGpJek9UVTFNak0wWHpFM05UTTNOelk0T1RNaUxDSnRaWEpqYUdGdWRGOXZjbVJsY2w5cFpDSTZJbkJwZUdWc1h6WTRPRGc0TW1aa01ESTVaVGN4TGpJek9UVTFNak0wWHpFM05UTTNOelk0T1RNaWZTd2ljMmx1WjJ4bFgzQmhlVzFsYm5SZllYUjBaVzF3ZENJNlptRnNjMlVzSW01bGVIUmZjR0Y1YldWdWRGOXBiblJsYm5ScGIyNGlPaUp3YVY5c2FYWmxYMk13T1Roak9ERmtaVGd3TWpSa00ySmlNemRpTVdGbFlqbG1aV0ZoWmprMkluMC4ydW9taHJCWGQwMzNWcDczdndxcDZLZXB0cUJZZWZQV2lmZzhCSG1iWmxTZ2EzUjEwUmVMajIxck43TlRsQ1kyX2IyaFJwRlNPQkNIVEZhUnIwbmFGdw==\n                    [gateway_type] => MIGS\n                    [iframe_id] => \n                    [order_id] => 502068\n                    [redirection_url] => https:\/\/teledoc.com.sa?wc-api=paymob_callback\n                    [save_card] => \n                )\n\n            [1] => stdClass Object\n                (\n                    [integration] => 14373\n                    [key] => ZXlKaGJHY2lPaUpJVXpVeE1pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SjFjMlZ5WDJsa0lqb3hNVGsyTkN3aVlXMXZkVzUwWDJObGJuUnpJam80TURBd0xDSmpkWEp5Wlc1amVTSTZJbE5CVWlJc0ltbHVkR1ZuY21GMGFXOXVYMmxrSWpveE5ETTNNeXdpYjNKa1pYSmZhV1FpT2pVd01qQTJPQ3dpWW1sc2JHbHVaMTlrWVhSaElqcDdJbVpwY25OMFgyNWhiV1VpT2lKaFltUjFiSEpoYUcxaGJpSXNJbXhoYzNSZmJtRnRaU0k2SWxsaGMyVmxiaUlzSW5OMGNtVmxkQ0k2SWs1Qklpd2lZblZwYkdScGJtY2lPaUpPUVNJc0ltWnNiMjl5SWpvaVRrRWlMQ0poY0dGeWRHMWxiblFpT2lKT1FTSXNJbU5wZEhraU9pSlNhWGxoWkdnaUxDSnpkR0YwWlNJNklsTmhkV1JwSUVGeUlpd2lZMjkxYm5SeWVTSTZJbE5CSWl3aVpXMWhhV3dpT2lKNVlYTnphVzR1WW14MVpXSmxjbko1UUdkdFlXbHNMbU52YlNJc0luQm9iMjVsWDI1MWJXSmxjaUk2SWpBMU1ESXdNalE1T1RJaUxDSndiM04wWVd4ZlkyOWtaU0k2SWpFeU5UY3hJaXdpWlhoMGNtRmZaR1Z6WTNKcGNIUnBiMjRpT2lKT1FTSjlMQ0pzYjJOclgyOXlaR1Z5WDNkb1pXNWZjR0ZwWkNJNlptRnNjMlVzSW1WNGRISmhJanA3SW0xbGNtTm9ZVzUwWDJsdWRHVnVkR2x2Ymw5cFpDSTZJbkJwZUdWc1h6WTRPRGc0TW1aa01ESTVaVGN4TGpJek9UVTFNak0wWHpFM05UTTNOelk0T1RNaUxDSnRaWEpqYUdGdWRGOXZjbVJsY2w5cFpDSTZJbkJwZUdWc1h6WTRPRGc0TW1aa01ESTVaVGN4TGpJek9UVTFNak0wWHpFM05UTTNOelk0T1RNaWZTd2ljMmx1WjJ4bFgzQmhlVzFsYm5SZllYUjBaVzF3ZENJNlptRnNjMlVzSW01bGVIUmZjR0Y1YldWdWRGOXBiblJsYm5ScGIyNGlPaUp3YVY5c2FYWmxYMk13T1Roak9ERmtaVGd3TWpSa00ySmlNemRpTVdGbFlqbG1aV0ZoWmprMkluMC5fRmZ4ZVNuZ01LYkJBdE5fcEYzWFNCSkthMDRDejVMb3ZKSFhmS0ZDME9JN19rUDNkVHlpN3NlUHh1bjhXaGJqZW9FZWM3b3hnRzVTa2JSMWhuOFFXdw==\n                    [gateway_type] => MIGS\n                    [iframe_id] => \n                    [order_id] => 502068\n                    [redirection_url] => https:\/\/teledoc.com.sa?wc-api=paymob_callback\n                    [save_card] => \n                )\n\n        )\n\n    [intention_order_id] => 502068\n    [id] => pi_live_c098c81de8024d3bb37b1aeb9feaaf96\n    [intention_detail] => stdClass Object\n        (\n            [amount] => 8000\n            [items] => Array\n                (\n                )\n\n            [currency] => SAR\n            [billing_data] => stdClass Object\n                (\n                    [apartment] => \n                    [floor] => \n                    [first_name] => abdulrahman\n                    [last_name] => Yaseen\n                    [street] => NA\n                    [building] => \n                    [phone_number] => 0502024992\n                    [shipping_method] => \n                    [city] => Riyadh\n                    [country] => SA\n                    [state] => Saudi Ar\n                    [email] => yassin.blueberry@gmail.com\n                    [postal_code] => 12571\n                )\n\n        )\n\n    [client_secret] => sau_csk_live_6a9d86b3f5904013f02091150a95f1ec\n    [payment_methods] => Array\n        (\n            [0] => stdClass Object\n                (\n                    [integration_id] => 14372\n                    [alias] => \n                    [name] => MIGS-online (APPLE PAY)\n                    [method_type] => online\n                    [currency] => SAR\n                    [live] => 1\n                    [use_cvc_with_moto] => \n                )\n\n            [1] => stdClass Object\n                (\n                    [integration_id] => 14373\n                    [alias] => \n                    [name] => MIGS-online\n                    [method_type] => online\n                    [currency] => SAR\n                    [live] => 1\n                    [use_cvc_with_moto] => \n                )\n\n        )\n\n    [special_reference] => pixel_688882fd029e71.23955234_1753776893\n    [extras] => stdClass Object\n        (\n            [creation_extras] => stdClass Object\n                (\n                    [merchant_intention_id] => pixel_688882fd029e71.23955234_1753776893\n                    [merchant_order_id] => pixel_688882fd029e71.23955234_1753776893\n                )\n\n            [confirmation_extras] => \n        )\n\n    [confirmed] => \n    [status] => intended\n    [created] => 2025-07-29T11:14:53.331906+03:00\n    [card_detail] => \n    [card_tokens] => Array\n        (\n        )\n\n    [object] => paymentintention\n)\n"
+29.07.2025 08:14:53 - Intention response for order # Loading Pixel -- "{\"cs\":\"sau_csk_live_6a9d86b3f5904013f02091150a95f1ec\",\"success\":true,\"intentionId\":\"pi_live_c098c81de8024d3bb37b1aeb9feaaf96\",\"centsAmount\":8000,\"intention_order_id\":502068}"
+30.07.2025 11:11:19 -  --------- merchant order id 8314_1753873713
+30.07.2025 11:11:19 -  --------- order id8314
+30.07.2025 11:11:19 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 367299
+    [pending] => false
+    [amount_cents] => 100
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14373
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 507986
+    [created_at] => 2025-07-30T14:10:37.904742+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-07-30T14:11:12.194772+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8314_1753873713
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 2582
+    [source_data_sub_type] => Visa
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => 61bfadd31ba266ca9c23568e0b17bb5b00a36605ba5ec0b8a0cb78c885f04fed46789ac5a04387594aec2fa0badeced930ede360f8a5a3f2bb1f12b2b51bc2c3
+)
+
+30.07.2025 11:11:19 -  --------- POSTArray
+(
+)
+
+30.07.2025 11:11:19 -  --------- errorrrrr
+30.07.2025 11:18:15 -  --------- merchant order id 8317_1753874169
+30.07.2025 11:18:15 -  --------- order id8317
+30.07.2025 11:18:15 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 367329
+    [pending] => false
+    [amount_cents] => 100
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14373
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 508029
+    [created_at] => 2025-07-30T14:17:25.639655+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-07-30T14:18:08.109424+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8317_1753874169
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 4625
+    [source_data_sub_type] => MasterCard
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => 0c16a49e7b7ded8f67d8a95815073aea3bb3563a2280cf48f0621d176896a78fa4f71728eacf1c17f0c8717efc8455569e499b8741eb6d919eda11e02fd044b8
+)
+
+30.07.2025 11:18:15 -  --------- POSTArray
+(
+)
+
+30.07.2025 11:18:15 -  --------- errorrrrr
+31.07.2025 07:34:16 -  --------- merchant order id 8351_1753947101
+31.07.2025 07:34:16 -  --------- order id8351
+31.07.2025 07:34:16 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 372657
+    [pending] => false
+    [amount_cents] => 100
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14373
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 513171
+    [created_at] => 2025-07-31T10:32:51.549513+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-07-31T10:34:09.541904+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8351_1753947101
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 2582
+    [source_data_sub_type] => Visa
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => 8abde4da908812d850a71aea3d8618aa8a69e531e3aa93e80cd8b268b9c98d8c47060fe7633c49b4fe7042e22cdeb5b16649183120a48b4871aa8a06b31b817c
+)
+
+31.07.2025 07:34:16 -  --------- POSTArray
+(
+)
+
+31.07.2025 07:34:16 -  --------- errorrrrr
+03.08.2025 11:06:34 -  --------- merchant order id 8495_1754218905
+03.08.2025 11:06:34 -  --------- order id8495
+03.08.2025 11:06:34 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 392348
+    [pending] => false
+    [amount_cents] => 100
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14373
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 531269
+    [created_at] => 2025-08-03T14:02:55.561817+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-08-03T14:06:26.611895+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8495_1754218905
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 2582
+    [source_data_sub_type] => Visa
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => 3c96acfb399ac830a70daefc625c9986de5c6f818716d02e06d046ac12113fd30f60b08dd5a2bcb6f2cc1250040a665a2a898218ee7f0da6bdda0747ddf4f724
+)
+
+03.08.2025 11:06:34 -  --------- POSTArray
+(
+)
+
+03.08.2025 11:06:34 -  --------- errorrrrr
+12.08.2025 09:21:43 -  --------- merchant order id 8606_1754990377
+12.08.2025 09:21:43 -  --------- order id8606
+12.08.2025 09:21:43 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 443523
+    [pending] => false
+    [amount_cents] => 100
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14373
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 576950
+    [created_at] => 2025-08-12T12:20:58.670532+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-08-12T12:21:36.542256+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8606_1754990377
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 2280
+    [source_data_sub_type] => Visa
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => 596c582c3e7f745e9a517c91142d091405be250ef4c7bce36d7db2524a3ef8981b052a1c02f939149540eedce4e900faf21ace8bf34684d31eb4e3626a363d78
+)
+
+12.08.2025 09:21:43 -  --------- POSTArray
+(
+)
+
+12.08.2025 09:21:43 -  --------- errorrrrr
+12.08.2025 10:27:29 -  --------- merchant order id 8609_1754994357
+12.08.2025 10:27:29 -  --------- order id8609
+12.08.2025 10:27:29 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 443758
+    [pending] => false
+    [amount_cents] => 100
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14373
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 577168
+    [created_at] => 2025-08-12T13:26:50.594643+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-08-12T13:27:22.543330+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8609_1754994357
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 2280
+    [source_data_sub_type] => Visa
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => 29d2c002c5d604278ea131f492f595bb3ba3f3f7cd892c3c561e5612c22dbf52668c238f173ddb8779c8299a41ec14a5ebca1f018b6ffedf87f35fec233ec25c
+)
+
+12.08.2025 10:27:29 -  --------- POSTArray
+(
+)
+
+12.08.2025 10:27:29 -  --------- errorrrrr
+13.08.2025 09:42:25 -  --------- merchant order id 8707_1755077924
+13.08.2025 09:42:25 -  --------- order id8707
+13.08.2025 09:42:25 -  --------- GETArray
+(
+    [wc-api] => paymob_callback
+    [id] => 449048
+    [pending] => false
+    [amount_cents] => 100
+    [success] => true
+    [is_auth] => false
+    [is_capture] => false
+    [is_standalone_payment] => true
+    [is_voided] => false
+    [is_refunded] => false
+    [is_3d_secure] => true
+    [integration_id] => 14373
+    [profile_id] => 10414
+    [has_parent_transaction] => false
+    [order] => 582005
+    [created_at] => 2025-08-13T12:41:38.213200+03:00
+    [currency] => SAR
+    [merchant_commission] => 0
+    [discount_details] => []
+    [is_void] => false
+    [is_refund] => false
+    [error_occured] => false
+    [refunded_amount_cents] => 0
+    [captured_amount] => 0
+    [updated_at] => 2025-08-13T12:42:19.104890+03:00
+    [is_settled] => false
+    [bill_balanced] => false
+    [is_bill] => false
+    [owner] => 11964
+    [merchant_order_id] => 8707_1755077924
+    [data_message] => Approved
+    [source_data_type] => card
+    [source_data_pan] => 4625
+    [source_data_sub_type] => MasterCard
+    [acq_response_code] => 00
+    [txn_response_code] => APPROVED
+    [hmac] => d90f292fc526eabcc530db17fb4ebeac57b84189493a5c311420c2e1f24d0870d396ad05ffcdbcdf2f7cd37a46059f03a88f06fe091735a3406af2de6da85f43
+)
+
+13.08.2025 09:42:25 -  --------- POSTArray
+(
+)
+
+13.08.2025 09:42:25 -  --------- errorrrrr

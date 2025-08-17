@@ -1,0 +1,84 @@
+
+---Downloaded files---
+The import files for: Doccure Elementor were successfully downloaded!
+Initial max execution time = 360
+Files info:
+Site URL = https://teledoc.com.sa
+Data file = /home/u381654102/domains/teledoc.com.sa/public_html/wp-content/themes/doccure/demo-content/demo-elementor/content.xml
+Widget file = /home/u381654102/domains/teledoc.com.sa/public_html/wp-content/themes/doccure/demo-content/demo-elementor/widgets.wie
+Customizer file = /home/u381654102/domains/teledoc.com.sa/public_html/wp-content/themes/doccure/demo-content/demo-elementor/doccure-export.dat
+Redux files:
+doccure_options -> /home/u381654102/domains/teledoc.com.sa/public_html/wp-content/themes/doccure/demo-content/demo-elementor/redux.json 
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Blog Sidebar : 
+
+Search - No Title - Imported
+Block - No Title - Widget already exists
+Block - No Title - Widget already exists
+Archives - No Title - Imported
+Tag Cloud - Tags - Imported
+
+Footer Style-1 column 1  : 
+
+Navigation Menu - documentation - Imported
+
+Footer Style-1 column 2  : 
+
+Navigation Menu - Treatments - Imported
+
+Footer Style-1 column 3  : 
+
+Navigation Menu - Specialities - Imported
+
+Footer Style-1 column 4  : 
+
+Navigation Menu - Utilites - Imported
+
+Footer Style-1 column 5  : 
+
+Text - Newsletter - Imported
+
+Footer Style-2 Column 1 : 
+
+Custom HTML - No Title - Imported
+
+Footer Style-2 Column 2 : 
+
+Navigation Menu - Specialities - Imported
+
+Footer Style-2 Column 3 : 
+
+Navigation Menu - Services - Imported
+
+Footer Style-2 Column 4 : 
+
+Custom HTML - Contact Us - Imported
+
+Footer Style-2 Column 5 : 
+
+Text - Newsletter - Imported
+
+
+
+---Importing Redux settings---
+Redux settings import for: doccure_options finished successfully!
+
+---Importing customizer settings---
+Error: The customizer import file is not in a correct format. Please make sure to use the correct customizer import file.
+
+---ocdi/after_import---
+

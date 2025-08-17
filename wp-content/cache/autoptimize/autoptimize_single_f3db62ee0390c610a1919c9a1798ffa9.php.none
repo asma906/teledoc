@@ -1,0 +1,7 @@
+jQuery(document).ready(function($){function getQueryParam(error){const urlParams=new URLSearchParams(window.location.search);return urlParams.get(error);}
+const errorMessage=getQueryParam('gatewayerror');if(errorMessage){displayWooCommerceError(decodeURIComponent(errorMessage))}});function displayWooCommerceError(message){jQuery('.flash-message').remove();const flashMessage=jQuery(`
+        <div class="flash-message">
+            <p>${message}</p>
+            <button class="close-flash">&times;</button>
+        </div>
+    `);jQuery('body').append(flashMessage);flashMessage.find('.close-flash').on('click',function(){flashMessage.css({opacity:0,transform:'translateX(100%)'});setTimeout(()=>flashMessage.remove(),300);});}

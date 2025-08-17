@@ -1,0 +1,61 @@
+# Translation of Plugins - WP Rollback &#8211; Rollback Plugins and Themes - Stable (latest release) in Arabic
+# This file is distributed under the same license as the Plugins - WP Rollback &#8211; Rollback Plugins and Themes - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-03-30 12:55:54+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: ar\n"
+"Project-Id-Version: Plugins - WP Rollback &#8211; Rollback Plugins and Themes - Stable (latest release)\n"
+
+#. translators: %s Link.
+#: wp-rollback.php:278
+msgid "Sorry, we couldn't find a changelog entry found for this version. Try checking the <a href=\"%s\" target=\"_blank\">developer log</a> on WP.org."
+msgstr "معذرةً، لم نتمكن من العثور على إدخال سجل التغيير لهذا الإصدار. حاول التحقق من <a href=\"%s\" target=\"_blank\">سجل المطوّر</a> على WP.org."
+
+#: wp-rollback.php:246 build/admin.js:1
+msgid "Loading..."
+msgstr "جاري التحميل..."
+
+#: src/class-rollback-multisite-compatibility.php:83 wp-rollback.php:241
+#: wp-rollback.php:403 wp-rollback.php:404 wp-rollback.php:514 build/admin.js:1
+#: build/admin.js:4
+msgid "Rollback"
+msgstr "تراجع Rollback"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: wp-rollback.php build/admin.js:1
+msgid "WP Rollback"
+msgstr "WP Rollback"
+
+#: wp-rollback.php:631
+msgid "An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href=\"https://wordpress.org/support/\">support forums</a>."
+msgstr "حدث خطأ غير متوقع. قد يكون الخطأ في WordPress.org أو في تكوين هذا الخادم. إذا كنت لا تزال تواجه مشاكل، يرجى محاولة اللجوء إلى <a href=\"https://wordpress.org/support/\">منتديات الدعم</a>."
+
+#: wp-rollback.php:634
+msgid "(WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.)"
+msgstr "(تعذّر على ووردبريس تأسيس اتصال آمن مع WordPress.org. يرجى الاتصال بمسؤول الخادم الخاص بك.)"
+
+#: wp-rollback.php:359
+msgid "You do not have sufficient permissions to perform rollbacks for this site."
+msgstr "ليس لديك الصلاحيات الكافية لإجراء عمليات التراجع (rollbacks) في هذا الموقع."
+
+#: src/rollback-action.php:49
+msgid "This rollback request is missing a proper query string. Please contact support."
+msgstr "طلب التراجع هذا يفتقد سلسلة استعلام مناسبة. يرجى الاتصال بالدعم."
+
+#: wp-rollback.php:242
+msgid "No Rollback Available: This is a non-WordPress.org theme."
+msgstr "لا يوجد استرجاع (Rollback) متاح: هذا قالب ليس له صلة بـ WordPress.org."
+
+#: wp-rollback.php:284
+msgid "Please select a version number to perform a rollback."
+msgstr "الرجاء تحديد رقم نسخة لإجراء التراجع."
+
+#: wp-rollback.php:142 wp-rollback.php:154
+msgid "Cheatin&#8217; huh?"
+msgstr "تتحايل، هاه؟"
