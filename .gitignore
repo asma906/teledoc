@@ -1,0 +1,17 @@
+# WordPress core
+wp-config.php
+wp-content/wp-cache/
+wp-content/cache/
+
+# Plugins / vendor
+node_modules/
+vendor/
+
+# Uploads (large media)
+wp-content/uploads/
+
+# Backups
+wp-content/wpvividbackups/
+*.zip
+*.tar
+*.gz
